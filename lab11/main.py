@@ -51,7 +51,7 @@ ax.hist(travel_minutes, edgecolor='white', bins=6)
 ax.set_title('Время на дорогу до университета')
 ax.set_xlabel('Время, мин')
 ax.set_ylabel('Число студентов')
-ax.grid(True, axis='y')
+ax.grid(axis='y')
 
 fig.savefig('charts/03_travel_time.png')
 
